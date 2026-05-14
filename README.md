@@ -38,4 +38,4 @@ Follow these steps to set up and explore the dashboard on your local machine:
 1. **Clone the Repository:**
 
    ```bash
-   git clone https://github.com/kshitijchavhan24/Employee-Attendance-Engagement-Dashboard.git
+   git clone https://github.com/kallyanipillewan1484/Employee-Attendance-Engagement-Dashboard.git
